@@ -1,0 +1,15 @@
+AT&T. Third-quarter 2026 Form 10-Q, postpaid phone churn and metric definition. https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm
+Verizon. Third-quarter 2026 results, SEC Form 8-K exhibit. https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm
+Federal Communications Commission. 2024 Communications Marketplace Report, paragraph 56. https://docs.fcc.gov/public/attachments/FCC-24-136A1_Rcd.pdf
+Ascarza, E. (2018). Retention Futility: Targeting High-Risk Customers Might be Ineffective. Journal of Marketing Research. https://journals.sagepub.com/doi/abs/10.1509/jmr.16.0163
+Ascarza, E., Iyengar, R., and Schleicher, M. (2016). The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment. Journal of Marketing Research. https://journals.sagepub.com/doi/10.1509/jmr.13.0483
+Matsuo-Iwasawa Laboratory, The University of Tokyo. GCI World Final Assignment Tutorial and Company A Dataset Overview (course materials).
+Company A input data mirror, revision 0b45c901ee182d1adc8a43b430219cfe2810a439. https://github.com/koushik0004/gci-telecom-domain-ml-model/tree/0b45c901ee182d1adc8a43b430219cfe2810a439/Final%20Assignment/telecom
+Independent copy of the Company A input data, revision 5dd07b1c22c3b54eba431539c216fed32279caa2. https://github.com/luistriana032006/telecom-churn-analysis/tree/5dd07b1c22c3b54eba431539c216fed32279caa2/data/raw
+Neslin, S. A., Gupta, S., Kamakura, W., Lu, J., and Mason, C. H. (2006). Defection Detection: Measuring and Understanding the Predictive Accuracy of Customer Churn Models. Journal of Marketing Research. https://doi.org/10.1509/jmkr.43.2.204
+Naik, P. A., Wedel, M., and Kamakura, W. A. (2010). Multi-Index Binary Response Analysis of Large Data Sets, section 4.1. Journal of Business & Economic Statistics. https://prasadnaik.faculty.ucdavis.edu/wp-content/uploads/sites/422/2016/11/jbes2010.pdf
+T-Mobile. Third-quarter 2026 results, investor relations release. https://investor.t-mobile.com/news-releases/news-release-details/t-mobile-delivers-strong-account-and-arpa-growth-translating
+Verizon. Connection issues and phone network settings, support troubleshooter. https://www.verizon.com/support/troubleshooter/network-settings/
+Databricks. Point-in-time feature joins, technical documentation. https://docs.databricks.com/gcp/en/machine-learning/feature-store/time-series
+Fabijan, A., et al. (2019). Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners. KDD. https://www.microsoft.com/en-us/research/publication/diagnosing-sample-ratio-mismatch-in-online-controlled-experiments-a-taxonomy-and-rules-of-thumb-for-practitioners/
+OpenAI ChatGPT/Codex. Generative AI assistance with research, analysis, and preparation, November 2026. [Add the course-required chat history share URL before submitting.]
